@@ -2,7 +2,7 @@
 
 [![Version](https://img.shields.io/npm/v/lambdify?style=for-the-badge)](https://npmjs.org/package/lambdify)
 
-[![Build Status](https://img.shields.io/github/workflow/status/Raxvis/lambdify/ci?style=for-the-badge)](https://github.com/Raxvis/lambdify/actions) [![Maintainability](https://img.shields.io/codeclimate/coverage-letter/Raxvis/lambdify?style=for-the-badge)](https://codeclimate.com/github/Raxvis/lambdify/maintainability) [![Test Coverage](https://img.shields.io/codecov/c/github/Raxvis/lambdify?style=for-the-badge)](https://codecov.io/gh/Raxvis/lambdify)
+[![Build Status](https://img.shields.io/github/workflow/status/Raxvis/lambdify/ci?style=for-the-badge)](https://github.com/Raxvis/lambdify/actions) [![Test Coverage](https://img.shields.io/codecov/c/github/Raxvis/lambdify?style=for-the-badge)](https://codecov.io/gh/Raxvis/lambdify)
 
 ![Monthly Downloads](https://img.shields.io/npm/dm/lambdify?style=for-the-badge)
 
